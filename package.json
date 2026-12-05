@@ -9,7 +9,7 @@
   "devDependencies": {
     "cheerio": "^0.20.0",
     "electron-prebuilt": "^1.2.0",
-    "iconv-lite": "^0.4.13",
+    "iconv-lite": "^0.7.0",
     "ipc": "0.0.1",
     "jquery": "^2.2.4",
     "jschardet": "^1.4.1",
