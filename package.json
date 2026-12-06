@@ -7,7 +7,7 @@
   },
   "author": "kzhrk",
   "devDependencies": {
-    "cheerio": "^0.20.0",
+    "cheerio": "^1.0.0",
     "electron-prebuilt": "^1.2.0",
     "iconv-lite": "^0.4.13",
     "ipc": "0.0.1",
