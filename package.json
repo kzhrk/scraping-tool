@@ -11,7 +11,7 @@
     "electron-prebuilt": "^1.2.0",
     "iconv-lite": "^0.4.13",
     "ipc": "0.0.1",
-    "jquery": "^2.2.4",
+    "jquery": "^4.0.0",
     "jschardet": "^1.4.1",
     "json2csv": "^3.6.2",
     "mime": "^1.3.4",
